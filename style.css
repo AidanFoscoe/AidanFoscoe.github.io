@@ -380,3 +380,12 @@ footer {
         margin: 40px 15px;
     }
 }
+#artifact-narrative {
+    background-color: #17231c !important;
+    border: 1px solid rgba(145, 182, 154, 0.25);
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 70px auto;
+    box-sizing: border-box;
+}
