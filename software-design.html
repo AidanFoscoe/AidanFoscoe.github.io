@@ -395,7 +395,49 @@
             <a href="algorithms.html" class="text-link">Next: Travlr Algorithms & Data Structures →</a>
         </div>
     </section>
-
+    <section class="assessment-content" id="artifact-narrative">
+        <div class="section-heading">
+            <p class="eyebrow">CS 499 CAPSTONE</p>
+            <h2>Software Design & Engineering Narrative</h2>
+            <p>
+                Android Inventory Solutions
+            </p>
+        </div>
+    
+        <div class="narrative-text">
+            <p>
+                The Inventory Solutions application is an Android application developed using Java, XML, and SQLite. It was originally created in an earlier course, CS-360: Mobile Architecture and Programming, and was selected for further enhancement as part of my CS 499 Computer Science Capstone. The original application provided basic inventory management functionality, including user authentication and the ability to store and display inventory records. During the capstone enhancement process, I focused on expanding its inventory management capabilities, improving data integrity, and making the application easier to use.
+            </p>
+    
+            <p>
+                I selected this artifact because it gave me an opportunity to revisit an application I had previously developed and apply the knowledge and skills I have gained throughout my computer science program. I wanted to demonstrate that I could take an existing application and improve it beyond its original functionality. Several changes were made to accomplish this. I expanded the inventory management functionality by implementing the ability to edit and delete existing inventory items in addition to adding new ones. I also improved the database functionality by adding a method to check for duplicate item names. This check ignores capitalization and accounts for the item currently being edited, preventing users from accidentally creating duplicate inventory records without interfering with legitimate updates.
+            </p>
+    
+            <p>
+                I also added low-stock notifications that alert users when an item quantity reaches five or fewer units. This required implementing notification functionality and handling the appropriate notification permissions. Another major improvement was adding search and filtering capabilities to the inventory screen. Users can now search for inventory items by name or category, with search results updating as they type. I also added a stock-level filter with three options: All Items, Low Stock, and In Stock. The In Stock feature will only show those items that are above the low stock baseline. These features make it easier to locate specific inventory records and monitor stock levels without having to manually review the entire inventory list. The inventory interface was also improved to support the additional functionality while maintaining the existing RecyclerView layout.
+            </p>
+    
+            <p>
+                These enhancements demonstrate several software development skills, including Java programming, XML interface development, SQLite database interaction, event-driven programming, and application debugging. More importantly, they helped me understand how individual components of an application depend on one another. For example, implementing search and filtering required me to consider how inventory records are retrieved from the database and how the displayed information should respond when a user changes their search or filter selections. Adding duplicate item prevention required me to develop a database query that checks existing item names without incorrectly preventing a user from editing an existing record.
+            </p>
+    
+            <p>
+                These enhancements demonstrate my ability to evaluate an existing software solution, identify areas that could be improved, and implement changes that better support its intended users. I focused on making inventory management more convenient while maintaining the functionality that was already in place. Through this process, I strengthened my understanding of software design, application testing, database interaction, and the importance of considering how individual features work together. This artifact primarily demonstrates my growth in software design and engineering, while also supporting my development in communication and security awareness.
+            </p>
+    
+            <p>
+                One of the most valuable parts of this process was learning how important it is to understand how different parts of an application depend on one another. While adding features, I encountered issues involving the connection between XML layouts and Java code, database operations, and the way information was displayed in the RecyclerView. For example, I had to troubleshoot a mismatch between a button type defined in the layout and the type expected by the Java adapter. This taught me that even a small inconsistency between files can cause an application to crash. I also encountered issues with XML resource files and learned the importance of carefully checking layout structures when modifying an existing interface.
+            </p>
+    
+            <p>
+                Another challenge was making sure that new functionality did not interfere with features that were already working. I learned to approach enhancements more carefully by making one change at a time, building the application, and testing the results before continuing. I tested the duplicate prevention functionality by attempting to add items with identical names, changing capitalization, editing existing items, and attempting to rename an item to a name that was already in use. I also tested the search and filtering features to make sure they displayed the correct inventory records. This helped me become more comfortable reading error messages, tracing problems back to their source, and understanding how changes affect the overall application.
+            </p>
+    
+            <p>
+                Overall, enhancing Inventory Solutions helped me recognize how much more goes into software development than simply writing code. A successful application needs to be reliable, maintainable, and easy for users to interact with. This experience strengthened my problem-solving and debugging skills and helped me better understand how to improve an existing software solution. I believe this artifact represents my growth as a computer science student because it demonstrates my ability to take an existing project, evaluate its weaknesses, and make meaningful improvements based on what I have learned throughout my degree program.
+            </p>
+        </div>
+    </section>
 </main>
 
 <footer>
