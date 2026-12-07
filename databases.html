@@ -187,7 +187,40 @@
 
     <!-- Database screenshots will be added here. -->
 
-    <!-- Completed database artifact narrative will be added here. -->
+    
+    <section id="artifact-narrative" class="assessment-content">
+        <div class="section-heading">
+            <h2>Database Artifact Narrative</h2>
+            <p>Inventory Solutions</p>
+        </div>
+    
+        <div class="narrative-text">
+            <p>
+                The artifact I selected for the database portion of my ePortfolio is my Android Inventory Solutions application, which I originally created during an earlier course in the Computer Science program. For this enhancement, I focused on improving the database structure and how the application handles inventory records. The application uses SQLite to store user information and inventory items, and I wanted to build on that functionality by making the database more organized and reliable.
+            </p>
+    
+            <p>
+                I included this artifact in my ePortfolio because it shows my ability to work with databases and improve an existing application instead of only creating something from scratch. The original application already supported adding, editing, and deleting inventory items, but I wanted to improve how those changes were stored and managed. One of the biggest improvements was adding an inventory history table that records when an item is added, updated, or deleted. I also added database indexes to improve how inventory information can be searched and retrieved. Another important improvement was creating a foreign key relationship between the inventory and history tables. This allows the application to preserve historical records even after an inventory item is deleted. By using ON DELETE SET NULL, the database can retain historical activity even after the associated inventory item has been removed. This allows the application to preserve a record of previous actions without requiring the original inventory record to remain in the active inventory table. I also used database transactions when making inventory changes so that the inventory update and its history record are handled together. These improvements demonstrate my understanding of database design, relationships, data integrity, and maintaining information within an application.
+            </p>
+    
+            <p>
+                This enhancement demonstrates my ability to evaluate and improve an existing database structure while maintaining data integrity. I applied database concepts such as relationships, indexing, transactions, and migrations to make the application more reliable. This artifact primarily demonstrates my database development skills and supports my understanding of software engineering and the importance of protecting and maintaining application data.
+            </p>
+    
+            <p>
+                One of the biggest things I learned during this process was that database design involves more than simply creating tables and storing information. I had to think about what should happen to historical records when an inventory item is deleted and how to make sure the database keeps information consistent. Adding the history table was a good learning experience because I had to make sure that inventory actions and their corresponding history records were saved together. I also learned more about database versioning and migrations. When I changed the database structure, I had to make sure the existing information was preserved instead of accidentally losing records.
+            </p>
+    
+            <p>
+                The foreign key relationship was probably the biggest challenge during this enhancement. At first, the database was not applying the relationship correctly, even though I had added it to the code. I had to investigate the database structure, check the foreign key information, and update the database version so the migration would run again. After correcting the migration, I tested the relationship by deleting an inventory item and checking whether its history records remained while the associated item IDs changed to NULL. This helped me understand how SQLite handles foreign key constraints and why testing database changes is important.
+            </p>
+    
+            <p>
+                Overall, this enhancement helped me become more comfortable working with databases and understanding how database design affects an application's reliability. I also learned that making changes to an existing application requires careful testing because a change that looks correct in the code does not always mean it is working correctly in the database. I feel that the final version of this artifact is a stronger example of my database development skills and shows how I can take an existing project and make meaningful improvements to it.
+            </p>
+        </div>
+    </section>
+
 
     <footer class="section">
         <p>
