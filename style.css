@@ -322,6 +322,7 @@ footer {
     }
 }
 
+
 @media (max-width: 500px) {
     .navbar {
         align-items: flex-start;
@@ -348,14 +349,19 @@ footer {
         font-size: 0.95rem;
         line-height: 1.85;
     }
+}
+
+/* Artifact Narrative Styling */
 
 #artifact-narrative {
     max-width: 1000px;
     margin: 70px auto;
-    padding: 40px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    padding: 45px;
+    background: linear-gradient(145deg, #263b2d, #1b2b21);
+    border: 1px solid rgba(145, 182, 154, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
 }
 
 #artifact-narrative .section-heading {
@@ -379,14 +385,4 @@ footer {
         padding: 24px;
         margin: 40px 15px;
     }
-}
-#artifact-narrative {
-    background: linear-gradient(145deg, #203127, #17231c);
-    border: 1px solid rgba(145, 182, 154, 0.3);
-    border-radius: 16px;
-    padding: 45px;
-    max-width: 1000px;
-    margin: 70px auto;
-    box-sizing: border-box;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
