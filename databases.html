@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases | Aidan Foscoe</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .database-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .database-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .database-card h3 {
+            color: var(--text);
+            margin-bottom: 12px;
+        }
+
+        .database-card p {
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .database-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .database-tags span {
+            background: var(--surface-light);
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .database-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">AF</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="self-assessment.html">About</a>
+            <a href="index.html#portfolio">Portfolio</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">CS-499 Capstone Artifact</p>
+        <h1>Inventory Database</h1>
+        <p>
+            Improving data organization, relationships, and reliability
+            through database design and development.
+        </p>
+    </header>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Project Overview</h2>
+        </div>
+
+        <p>
+            The Inventory Solutions application originally used an SQLite
+            database to store user accounts and inventory information.
+            For my database enhancement, I expanded the existing database
+            to provide better tracking of inventory changes, stronger
+            relationships between records, and more efficient data access.
+        </p>
+
+        <div class="database-tags">
+            <span>SQLite</span>
+            <span>Android</span>
+            <span>Java</span>
+            <span>Database Design</span>
+            <span>Foreign Keys</span>
+            <span>SQL Transactions</span>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Database Enhancements</h2>
+            <p>
+                The enhancements focused on improving how inventory data
+                is stored, tracked, and maintained.
+            </p>
+        </div>
+
+        <div class="database-grid">
+
+            <div class="database-card">
+                <h3>Inventory History Tracking</h3>
+                <p>
+                    Added an inventory_history table to record when items
+                    are added, updated, or deleted. The history includes
+                    item names, quantity changes, and timestamps.
+                </p>
+            </div>
+
+            <div class="database-card">
+                <h3>Database Transactions</h3>
+                <p>
+                    Added transactions so inventory changes and their
+                    corresponding history records are handled together.
+                    This helps prevent incomplete updates if an operation
+                    fails.
+                </p>
+            </div>
+
+            <div class="database-card">
+                <h3>Foreign Key Relationships</h3>
+                <p>
+                    Established a relationship between inventory items
+                    and their history records. The ON DELETE SET NULL
+                    behavior preserves historical records even after an
+                    inventory item is removed.
+                </p>
+            </div>
+
+            <div class="database-card">
+                <h3>Indexes and Query Efficiency</h3>
+                <p>
+                    Added indexes for inventory names and quantities to
+                    improve data retrieval. The name index also supports
+                    case-insensitive searching.
+                </p>
+            </div>
+
+            <div class="database-card">
+                <h3>Database Migration</h3>
+                <p>
+                    Updated the database version and implemented a
+                    migration to introduce the foreign key relationship
+                    while preserving existing history records.
+                </p>
+            </div>
+
+            <div class="database-card">
+                <h3>Data Integrity</h3>
+                <p>
+                    Enabled foreign key constraints and tested database
+                    behavior to verify that inventory history remains
+                    available when associated items are deleted.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Technical Concepts</h2>
+        </div>
+
+        <p>
+            This enhancement demonstrates my understanding of relational
+            database design, data integrity, SQL transactions, foreign
+            key constraints, indexing, and database migrations. It also
+            demonstrates how database decisions affect the reliability
+            and long-term maintainability of an application.
+        </p>
+    </section>
+
+    <!-- Database screenshots will be added here. -->
+
+    <!-- Completed database artifact narrative will be added here. -->
+
+    <footer class="section">
+        <p>
+            <a href="index.html">Back to Portfolio</a>
+            |
+            <a href="software-design.html">Software Design & Engineering</a>
+            |
+            <a href="algorithms.html">Algorithms & Data Structures</a>
+        </p>
+    </footer>
+
+</body>
+</html>
