@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travlr | Algorithms & Data Structures</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .artifact-intro {
+            max-width: 1000px;
+            margin: auto;
+            padding: 45px 6%;
+        }
+
+        .artifact-intro p {
+            color: var(--muted);
+            margin-bottom: 20px;
+            max-width: 850px;
+        }
+
+        .artifact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .artifact-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .artifact-card h3 {
+            color: var(--accent);
+            margin-bottom: 14px;
+            font-size: 1.2rem;
+        }
+
+        .artifact-card p {
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+
+        .complexity {
+            display: inline-block;
+            color: var(--accent);
+            background: var(--surface-light);
+            border-radius: 5px;
+            padding: 5px 10px;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.8rem;
+            margin-top: 8px;
+        }
+
+        .technology-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .technology-list span {
+            background: var(--surface-light);
+            color: var(--accent);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 8px 14px;
+            font-size: 0.85rem;
+        }
+
+        .artifact-note {
+            background: linear-gradient(145deg, #263b2d, #1b2b21);
+            border: 1px solid rgba(145, 182, 154, 0.3);
+            border-radius: 14px;
+            padding: 35px;
+            margin-top: 45px;
+        }
+
+        .artifact-note p {
+            color: var(--muted);
+        }
+
+        @media (max-width: 700px) {
+            .artifact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .artifact-note {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">AF<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="software-design.html">Inventory Solutions</a>
+            <a href="algorithms.html">Travlr</a>
+            <a href="databases.html">Databases</a>
+        </div>
+    </nav>
+
+    <header class="assessment-header">
+        <p class="eyebrow">CS 499 CAPSTONE / ARTIFACT 02</p>
+        <h1>Travlr <span style="color: var(--accent);">Getaways</span></h1>
+        <p>
+            Improving travel search and trip organization through
+            algorithms and data structures.
+        </p>
+    </header>
+
+    <main>
+
+        <section class="artifact-intro" id="overview">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About the Project</h2>
+
+            <p>
+                Travlr is a full-stack travel application originally
+                developed as part of CS-465: Full Stack Development.
+                The application allows users to explore travel
+                destinations and provides an administrative interface
+                for managing trip information.
+            </p>
+
+            <p>
+                The original application was developed using Angular
+                for the administrative interface, Express and Node.js
+                for the server-side functionality, and MongoDB for
+                storing application data.
+            </p>
+
+            <p>
+                For my CS-499 capstone, I focused on improving how
+                travel information is searched, organized, and sorted.
+                I wanted to make the application more efficient when
+                working with destination information and trip prices
+                while demonstrating my understanding of algorithms
+                and data structures.
+            </p>
+
+            <div class="technology-list">
+                <span>JavaScript</span>
+                <span>Angular</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>Hash Maps</span>
+                <span>Merge Sort</span>
+            </div>
+        </section>
+
+        <section class="section" id="enhancements">
+            <p class="eyebrow">CAPSTONE ENHANCEMENTS</p>
+            <h2>What I Improved</h2>
+
+            <p class="section-description">
+                The enhancements focused on making destination
+                searches and trip organization more efficient and
+                giving users additional ways to find travel options.
+            </p>
+
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <p class="project-number">01 / SEARCH</p>
+                    <h3>Destination Search</h3>
+                    <p>
+                        Implemented a hash map to organize destination
+                        information and improve how the application
+                        searches for matching destinations.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <p class="project-number">02 / SORTING</p>
+                    <h3>Merge Sort</h3>
+                    <p>
+                        Added merge sort functionality to organize
+                        trips by price in ascending or descending
+                        order.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <p class="project-number">03 / FILTERING</p>
+                    <h3>Price Range Filtering</h3>
+                    <p>
+                        Added minimum and maximum price filters so
+                        users can narrow down available trips based
+                        on their preferred price range.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <p class="project-number">04 / COMBINED SEARCH</p>
+                    <h3>Destination and Price Filtering</h3>
+                    <p>
+                        Combined destination searching with price
+                        filtering, allowing users to narrow results
+                        using more than one condition.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <p class="project-number">05 / USER EXPERIENCE</p>
+                    <h3>Restore Original Order</h3>
+                    <p>
+                        Added the ability to clear search and filtering
+                        selections and return the trips to their
+                        original order.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="algorithms">
+            <p class="eyebrow">ALGORITHMS & DATA STRUCTURES</p>
+            <h2>Technical Concepts</h2>
+
+            <p class="section-description">
+                These enhancements allowed me to apply algorithmic
+                concepts to an existing application and understand
+                how different approaches affect performance.
+            </p>
+
+            <div class="artifact-grid">
+
+                <div class="artifact-card">
+                    <h3>Hash Map</h3>
+                    <p>
+                        A hash map stores information using key-value
+                        pairs. I used this data structure to organize
+                        destination information so that the application
+                        could locate destinations without repeatedly
+                        searching through the entire collection.
+                    </p>
+                    <p>
+                        This provides average-case constant-time
+                        lookup when accessing entries by key.
+                    </p>
+                    <span class="complexity">Average lookup: O(1)</span>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Merge Sort</h3>
+                    <p>
+                        Merge sort is a divide-and-conquer sorting
+                        algorithm. It divides a collection into
+                        smaller sections, sorts those sections, and
+                        combines them into an ordered result.
+                    </p>
+                    <p>
+                        I applied this algorithm to organize trips
+                        based on their prices.
+                    </p>
+                    <span class="complexity">Time complexity: O(n log n)</span>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Filtering Algorithms</h3>
+                    <p>
+                        The price and destination filters evaluate
+                        trip information against the conditions
+                        selected by the user. Combining these filters
+                        allows multiple conditions to be applied
+                        to the same results.
+                    </p>
+                    <span class="complexity">Filtering: O(n)</span>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Maintaining Data Order</h3>
+                    <p>
+                        I also worked on preserving the original
+                        trip order so that clearing a search or
+                        sorting selection would not leave the
+                        displayed results in an unexpected order.
+                    </p>
+                    <p>
+                        This helped me consider how data should
+                        be maintained as users interact with the
+                        application.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="artifact-note">
+                <h3>What I Learned</h3>
+                <p>
+                    Working on Travlr helped me better understand
+                    that choosing the right data structure or
+                    algorithm can make a real difference in how
+                    an application performs. Instead of only
+                    focusing on whether a feature works, I had
+                    to consider how information is stored,
+                    retrieved, sorted, and presented to the user.
+                </p>
+            </div>
+        </section>
+
+        <!-- Completed artifact narrative will be added here. -->
+
+        <!-- Source code links will be added after GitHub uploads. -->
+
+        <section class="section">
+            <a href="index.html" class="text-link">
+                ← Back to Portfolio
+            </a>
+            <br>
+            <a href="software-design.html" class="text-link">
+                View Inventory Solutions →
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Aidan Foscoe | Computer Science ePortfolio</p>
+    </footer>
+
+</body>
+</html>
