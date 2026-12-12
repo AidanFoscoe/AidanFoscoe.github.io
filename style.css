@@ -459,3 +459,57 @@ footer {
 .project-navigation .text-link {
     margin-top: 0;
 }
+
+/* Capstone Code Review */
+
+.code-review {
+    border-top: 1px solid var(--border);
+}
+
+.code-review-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px;
+    margin-top: 35px;
+    transition: border-color 0.25s ease;
+}
+
+.code-review-card:hover {
+    border-color: var(--accent);
+}
+
+.code-review-icon {
+    min-width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    color: var(--accent);
+    font-size: 1.8rem;
+}
+
+.code-review-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.code-review-card p {
+    color: var(--muted);
+    margin-bottom: 22px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    .code-review-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+}
